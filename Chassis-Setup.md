@@ -1,6 +1,11 @@
 ### Preparing The Chassis
 In this part you will learn how to assemble the Echo Rover chassis. Feel free to modify the chassis however you see fit at any step, I will go through what I did I will also offer suggestions for anyone building their own.
 
+### Reference Photos
+In the end you should have a rover looking similar to this:
+![Rover3D](https://i.imgur.com/7CUZOTv.png) ![](https://i.imgur.com/laxHWcP.jpg)
+
+
 ## Chassis Setup
 The first 3 items you will need for the initial chassis setup are:
 
