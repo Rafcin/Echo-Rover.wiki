@@ -3,7 +3,7 @@ In this part you will learn how to assemble the Echo Rover chassis. Feel free to
 
 ### Reference Photos
 In the end you should have a rover looking similar to this:
-![Rover3D](https://i.imgur.com/7CUZOTv.png) ![](https://i.imgur.com/laxHWcP.jpg)
+![](https://i.imgur.com/laxHWcP.jpg)
 
 
 ## Chassis Setup
@@ -24,6 +24,14 @@ These are the key components you need to assemble the base chassis, the first st
 ### Step Two
 Once you have the encoders in and the chassis assembled you need to take the  encoder wires and route them up to the top. Then follow this wiring diagram. A few things to keep in mind, at least one of the encoder transmission wires must be reversed to have both using positive values (you'll see on the diagram.)
 ![Roboclaw Connections](https://i.imgur.com/GXl8oj2.png)
+
+### Step Three
+Now that you have a the wiring done you'll need to 3d print the parts needed for the top portion of the chassis. This part is the easiest part and should only take you a few minutes after you have your wires and everything organized and tied.
+![Rover3D](https://i.imgur.com/7CUZOTv.png)
+
+Above is the rendering of how the rover will look when it's finished. The process is straight forward, you first place the second plate above the main plate using x1 long stilt and x1 medium stilt but make sure you have your battery velcro in pace first. Then once you place the plate uptop you can mount the 3d printed parts. The lidar goes to the front of the chassis and its front holes line up with the front holes on the top plate. Then directly behind the lidar mount you mount the Xavier print (make sure the Xavier is already in the mount) and the Zed camera mount in the hole created for it (use a drill to put a screw in the small hole to hold the pole.).
+![](https://i.imgur.com/28TpPvW.png)
+
 
 
 
